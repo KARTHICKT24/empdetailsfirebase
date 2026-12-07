@@ -1,4 +1,3 @@
-<img width="1663" height="946" alt="image" src="https://github.com/user-attachments/assets/dc4c76e9-cc8f-4741-9b21-b6310eb508d1" />
 # Ex.No:1 To create a employee details fields and to display the employee details using Firebase Database in Android Studio.
 
 
@@ -346,10 +345,10 @@ public class MainActivity extends AppCompatActivity {
 
 
 ## OUTPUT
-<img width="1591" height="988" alt="Pixel 9 Employee Manager UI" src="https://github.com/user-attachments/assets/47813f5f-5fb6-42e9-926d-cfb5e7281348" />
+<img width="1591" height="988" alt="ex1kk" src="https://github.com/user-attachments/assets/280bd943-3f1e-4c46-a8c1-960c738906e6" />
 
+<img width="1663" height="946" alt="ex1 1kk" src="https://github.com/user-attachments/assets/bbc11952-ba28-465d-930d-0509d837d5f8" />
 
-<img width="1663" height="946" alt="image" src="https://github.com/user-attachments/assets/23f0cef7-89c8-4403-9e36-d1e2a78eb3cd" />
 
 
 
